@@ -1,0 +1,5 @@
+{
+  "name": "TimerNine",
+  "description": "A minimalist, aesthetic Pomodoro timer designed for deep work sessions with customizable cycles, dark mode, and fullscreen support.",
+  "requestFramePermissions": []
+}
